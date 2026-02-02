@@ -734,9 +734,3 @@ AI Project/
 - **Thread-safe UUID**: Mutex-protected RNG with stack-allocated char buffer (no `stringstream` overhead)
 - **HNSW quality trimming**: Removes the *least similar* connection when trimming, maintaining graph quality
 - **KD-Tree pruning**: Skips subtrees using split-plane distance bounds for cosine similarity
-
----
-
-## License
-
-MIT
