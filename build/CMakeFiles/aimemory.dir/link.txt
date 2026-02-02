@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -bundle -Wl,-headerpad_max_install_names -Xlinker -undefined -Xlinker dynamic_lookup -flto -o aimemory.cpython-313-darwin.so CMakeFiles/aimemory.dir/src/bindings.cpp.o  libaimemory_core.a

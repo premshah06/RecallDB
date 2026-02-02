@@ -1,0 +1,6 @@
+/Users/premshah/Master/AI Project/build/CMakeFiles/aimemory_core.dir
+/Users/premshah/Master/AI Project/build/CMakeFiles/aimemory.dir
+/Users/premshah/Master/AI Project/build/CMakeFiles/test_vector.dir
+/Users/premshah/Master/AI Project/build/CMakeFiles/test.dir
+/Users/premshah/Master/AI Project/build/CMakeFiles/edit_cache.dir
+/Users/premshah/Master/AI Project/build/CMakeFiles/rebuild_cache.dir

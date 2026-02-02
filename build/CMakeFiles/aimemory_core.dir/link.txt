@@ -1,0 +1,2 @@
+/usr/bin/ar qc libaimemory_core.a CMakeFiles/aimemory_core.dir/src/vector.cpp.o CMakeFiles/aimemory_core.dir/src/memory_entry.cpp.o CMakeFiles/aimemory_core.dir/src/memory_store.cpp.o CMakeFiles/aimemory_core.dir/src/index/brute_force_index.cpp.o CMakeFiles/aimemory_core.dir/src/index/kdtree_index.cpp.o CMakeFiles/aimemory_core.dir/src/index/hnsw_index.cpp.o CMakeFiles/aimemory_core.dir/src/utils/uuid.cpp.o
+/usr/bin/ranlib libaimemory_core.a
